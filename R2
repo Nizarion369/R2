@@ -1,0 +1,42 @@
+#include<iostream>
+#include<windows.h>
+#include<ctime>
+#include<cstdlib>
+using namespace std;
+
+
+int main() {
+	SetConsoleCP(1251);
+	SetConsoleOutputCP(1251);
+	srand(time(NULL));
+	int bal = 100;
+	int choice;
+	int bet;
+	int menu;
+	cout << "[1] Начать игру\n";
+	cout << "[2] Выйти\n";
+	cin >> menu;
+	if (menu == 1) {
+		while (bal > 0 && bal < 200) {
+			cout << bal;
+			cout << "Выбери сторону (1 орел, 2 решка):";
+			cin >> choice;
+			int penny = rand() % 2 + 1;
+			if (penny == 1) {
+				cout << "Выпал орел!";
+
+			}
+			else {
+				cout << "Выпал решка!";
+			}
+			if (choice == penny) {
+				cout << "Игрок выйграл!";
+				bal =+ bet;
+			}
+			else if (choice != penny) {
+				cout << "Игрок проиграл!";
+				bal =- bet;
+			}
+		}
+	}
+}
