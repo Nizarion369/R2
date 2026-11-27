@@ -11,14 +11,14 @@ int main() {
 	srand(time(NULL));
 	int bal = 100;
 	int choice;
-	int bet;
+	int bet = 0;
 	int menu;
 	cout << "[1] Начать игру\n";
 	cout << "[2] Выйти\n";
 	cin >> menu;
 	if (menu == 1) {
 		while (bal > 0 && bal < 200) {
-			cout << bal;
+			cout << bal << endl;
 			cout << "Выбери сторону (1 орел, 2 решка):";
 			cin >> choice;
 			int penny = rand() % 2 + 1;
@@ -31,11 +31,11 @@ int main() {
 			}
 			if (choice == penny) {
 				cout << "Игрок выйграл!";
-				bal =+ bet;
+				bal += bet;
 			}
 			else if (choice != penny) {
 				cout << "Игрок проиграл!";
-				bal =- bet;
+				bal -= bet;
 			}
 		}
 	}
