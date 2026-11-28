@@ -21,6 +21,10 @@ int main() {
 			cout << bal << endl;
 			cout << "Сделайте ставку\n";
 			cin >> bet;
+			while(bet < 1 || bal < bet){
+				cout << "Неверная сумма монеток! Введите другую сумму:";
+				cin >> bet;
+			}
 			cout << "Выбери сторону (1 орел, 2 решка):";
 			cin >> choice;
 			int penny = rand() % 2 + 1;
