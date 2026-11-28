@@ -19,6 +19,8 @@ int main() {
 	if (menu == 1) {
 		while (bal > 0 && bal < 200) {
 			cout << bal << endl;
+			cout << "Сделайте ставку\n";
+			cin >> bet;
 			cout << "Выбери сторону (1 орел, 2 решка):";
 			cin >> choice;
 			int penny = rand() % 2 + 1;
